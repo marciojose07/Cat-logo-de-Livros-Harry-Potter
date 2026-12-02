@@ -1,0 +1,63 @@
+.app {
+  min-height: 100vh;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #f1f1f1;
+  text-align: center;
+}
+
+.app h1 {
+  color: #f5c518;
+  margin-bottom: 1.5rem;
+}
+
+.btn-buscar {
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  background: #f5c518;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.1s, background 0.2s;
+}
+
+.btn-buscar:hover:not(:disabled) {
+  background: #ffd84d;
+}
+
+.btn-buscar:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.btn-buscar:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.mensagens {
+  min-height: 2rem;
+  margin: 1rem 0;
+}
+
+.carregando { color: #f5c518; }
+.erro { color: #ff6b6b; font-weight: 600; }
+
+.conteudo {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.area-lista { flex: 1; min-width: 0; }
+.area-detalhes { flex: 1.4; min-width: 0; }
+
+@media (max-width: 700px) {
+  .conteudo { flex-direction: column; }
+  .area-lista, .area-detalhes { width: 100%; flex: none; }
+}

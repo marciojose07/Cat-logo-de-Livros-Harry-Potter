@@ -1,0 +1,32 @@
+.book-item {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  color: #f1f1f1;
+  background: #16213e;
+  border: 2px solid #2a3a6a;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s, transform 0.1s, border-color 0.15s;
+}
+
+.book-item:hover {
+  background: #1f2f5c;
+  border-color: #f5c518;
+  transform: translateX(4px);
+}
+
+.book-item.selecionado {
+  border-color: #f5c518;
+  background: #243a73;
+}
+
+.book-item span {
+  color: #f5c518;
+  font-weight: 600;
+}
